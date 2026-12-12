@@ -1,12 +1,12 @@
 # Hi, I'm Sakhapuram Prasanna 👋
 
-ECE graduate (2026) from Nellore, India, aspiring **Data Analyst**. I turn raw data into clear insights using Python, SQL and Excel.
+ECE graduate (2026) from Nellore, India, aspiring **Data Analyst**. I turn raw data into clear insights using Python, SQL, Power bi and Excel.
 
 ## 🛠️ Skills
 
 - **Languages:** Python, SQL
 - **Analytics & BI:** Excel, Power BI
-- **Currently learning:** Pandas, NumPy, Matplotlib, Streamlit, MySQL, Git
+- **Currently learning:** Pandas, NumPy, Matplotlib, Streamlit, MySQL
 
 ## 🚀 Projects
 
