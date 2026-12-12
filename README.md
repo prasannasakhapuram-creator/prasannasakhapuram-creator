@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Sakhapuram Prasanna 👋
 
-<!--
-**prasannasakhapuram-creator/prasannasakhapuram-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ECE graduate (2026) from Nellore, India, aspiring **Data Analyst**. I turn raw data into clear insights using Python, SQL and Excel.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Python, SQL
+- **Analytics & BI:** Excel, Power BI
+- **Currently learning:** Pandas, NumPy, Matplotlib, Streamlit, MySQL, Git
+
+## 🚀 Projects
+
+**[Sales & Profit Analysis Dashboard](https://github.com/prasannasakhapuram-creator/sales-profit-dashboard)**
+Streamlit dashboard analyzing sales, profit and discount impact on the Superstore dataset.
+Tech: Python, Pandas, SQL, NumPy, Streamlit
+
+**[Amazon Sales Excel Dashboard](https://github.com/prasannasakhapuram-creator/amazon-sales-excel-dashboard)**
+Amazon India sales analysis dashboard with SUMIFS, COUNTIFS, charts and dropdown filters.
+Tech: Excel
+
+## 🎓 Education
+
+B.Tech in Electronics & Communication Engineering, Sree Venkateswara College of Engineering, Nellore (2022–2026)
+
+## 📜 Certifications
+
+- Tata GenAI Data Analytics (Forage)
+- Deloitte Data Analytics (Forage)
+- Python with GenAI (Think Champ)
+- Google Cloud: Intro to Generative AI Studio
+
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/prasanna-sakhapuram)
