@@ -11,12 +11,12 @@ ECE graduate (2026) from Nellore, India, aspiring **Data Analyst**. I turn raw d
 ## 🚀 Projects
 
 **[Sales & Profit Analysis Dashboard](https://github.com/prasannasakhapuram-creator/sales-profit-dashboard)**
-Streamlit dashboard analyzing sales, profit and discount impact on the Superstore dataset.
-Tech: Python, Pandas, SQL, NumPy, Streamlit
+- Streamlit dashboard analyzing sales, profit and discount impact on the Superstore dataset
+- **Tech:** Python, Pandas, SQL, NumPy, Streamlit
 
 **[Amazon Sales Excel Dashboard](https://github.com/prasannasakhapuram-creator/amazon-sales-excel-dashboard)**
-Amazon India sales analysis dashboard with SUMIFS, COUNTIFS, charts and dropdown filters.
-Tech: Excel
+- Amazon India sales analysis dashboard with SUMIFS, COUNTIFS, charts and dropdown filters
+- **Tech:** Excel
 
 ## 🎓 Education
 
