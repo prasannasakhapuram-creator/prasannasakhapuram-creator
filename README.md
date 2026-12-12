@@ -1,4 +1,4 @@
-# Hi, I'm Sakhapuram Prasanna 👋
+# Hi, I'm Prasanna Sakhapuram 👋
 
 ECE graduate (2026) from Nellore, India, aspiring **Data Analyst**. I turn raw data into clear insights using Python, SQL, Power bi and Excel.
 
